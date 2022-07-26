@@ -1,0 +1,1 @@
+[https://i.postimg.cc/MGMVptVv/validacion-2.jpg](validación de usuarios )
