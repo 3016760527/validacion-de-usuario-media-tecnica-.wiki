@@ -1,0 +1,1 @@
+[https://i.postimg.cc/MGMVptVv/validacion-2.jpg](https://i.postimg.cc/MGMVptVv/validacion-2.jpg)
