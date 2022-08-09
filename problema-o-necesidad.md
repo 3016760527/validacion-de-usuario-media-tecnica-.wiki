@@ -1,0 +1,2 @@
+ La pregunta principal es, cómo vamos a rescatar a estas especies en peligro pues será reportando a las autoridades competentes sobre el altercado que se está presentando en la vivienda, sector o localidad
+ Cómo lo vamos a hacer, se ha estado implementando una página web que le permita a la sociedad conocer los cuidados que deben de tener estos animales, van a poder encontrar contactos de asistencia médica, centros de ayuda y de las autoridades de emergencia
