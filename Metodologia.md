@@ -1,0 +1,1 @@
+La metodología podemos ayudar a investigar  sobre  los animales que podemos  rescatar,sobre lo mas maltratados, y los que sufren por alimentación.
